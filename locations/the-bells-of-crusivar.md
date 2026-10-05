@@ -36,6 +36,22 @@ This is the single most important observation of the night:
 
 **The obvious pairing:** an off-count bell in the east tower and a synchronised group that ignores the ritual. **The bell may be their clock.**
 
+## Follow-up: Trail Went Cold
+**Raker and Danior tried to track down the people who don't stop and found little.** They returned to [The Warm Ash](locations/the-warm-ash.md), where Krell's guards collected them.
+
+## Raker's Theory: Replaced Souls
+**[Raker](pcs/raker.md) suspects some people in Crusivar have had their souls *replaced*, perhaps an offshoot of the Hollowing rituals.** During the bells, the synced group don't meditate like everyone else; they seem to **"turn off."** That is very out of custom for the city.
+
+Supporting threads:
+- The **[Hollowing](items/the-hollowing-ledger.md)** scoops a soul out. Mortivar's merciful original is literally the **[Rite of the Vessel](items/the-rite-of-the-vessel.md)**: a body as a *container*. If a soul can be taken out, can something else be put in?
+- **[Palewater](locations/palewater.md)**: 180 people **breathing as one**, entranced. Same "in sync" signature.
+- **[The Hollowed Woman](npcs/hollowed-woman.md)**: an *evolved or layered* version of the ritual.
+- **⚡ Supported by [Krell](npcs/inquisitor-krell.md):** the Inquisitor turned out to be **a demon, or a body occupied by one.** A Crusader shell with something else inside is the theory made real.
+- If the off-count east bell is their **clock** (or their *off switch*), the bells may be how they are kept in line.
+
+## The Bellmaker
+- **Master Idony** — the bellmaker. Whoever made the bells would know if the east bell is truly off, or if the fault is in the ringing.
+
 ## Open Questions
 - **Who is the east-tower ringer?** Is he a Crusader at all? How did an outsider take a sought-after rank?
 - **Is the off-beat a signal, a countdown, or a flaw?** If it's a count, *what number*, and does it change?

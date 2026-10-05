@@ -3,8 +3,8 @@
 [View Wiki](https://shanembrown.github.io/dnd-campaign/)
 
 ## Current Location
-- **At [The Waystation](locations/the-waystation.md) — less than a day from [Crusivar](locations/crusivar.md)** — travelling with **[Jory Tinwhistle](npcs/jory-tinwhistle.md)'s Travelling Wonder Show** and her walking wagon **Gertrude**. The party **joined the show as performers** (Raker = **The Lamplighter**, Das = **The Trickster**, Hazik = **The Great Mysterio**, Danior = **The Titan from the Tundra**) to **enter Crusivar undetected** — they stand out badly on Forden and **[Inquisitor Marrek](npcs/inquisitor-marrek.md) is hunting them**. After their first show, **7 Skeletons + 1 Cult Fanatic ambushed the camp — the party won**, but Jory's people cannot fight. **⚠️ Unresolved: how the Circle found them.** Also aboard Gertrude: **[The Oracle](npcs/the-oracle.md)**, a coin-operated owl automaton whose petty fortunes have proven **verifiably accurate**.
-- **Party levels to 5** at the start of next session.
+- **Inside [Crusivar](locations/crusivar.md)**, staying at **[The Warm Ash](locations/the-warm-ash.md)** (rooms 7–9; a Crusader commander rents room 6). The party wears self-applied ash marks and blends into the vast crowd. **Session ended at the central cathedral, just after a narrow victory over [Inquisitor Krell](npcs/inquisitor-krell.md), who was revealed to be a DEMON** (or occupied by one). **[Halden Vayer](npcs/halden-vayer.md)**, Finn's Crusader lover, then burst through the back door and introduced himself.
+- **[The Bells of Crusivar](locations/the-bells-of-crusivar.md):** the east bell is off, its ringer counts, and some citizens "turn off" during the bells instead of meditating. Raker suspects **souls are being replaced**, and Krell makes that look real.
 - **Palewater is resolved.** The silencing was the work of **[Inquisitor-Scholar Teodric Garrow](npcs/teodric-garrow.md)**, whose **[Rite of Purification](items/the-rite-of-purification.md)** proved to be a concealed corruption of Mortivar's merciful **[Rite of the Vessel](items/the-rite-of-the-vessel.md)** — decoding both exposed exactly how the **Hollowing** is made *and how to undo it*. The reversal was cut short when the tide flooded the salt pans: **Garrow, the first 12, and ~20–23 others were lost**, and **[Dessa Kell](npcs/dessa-kell.md)** (whose Echo was destroyed rather than named) rose among the resisting undead and did not return. **But the day after, the town and its people were "remarkably back to normal" — the freed were RESTORED, not merely released. The cure works on the living.**
 
 ## Current Goal
@@ -38,12 +38,12 @@
   - [Candlekeep](locations/candlekeep.md) - Avowed library city on Forden (party landed, then fled)
     - [The Reaver's Tooth](locations/the-reavers-tooth.md) - port bar in Candlekeep
   - [Palewater](locations/palewater.md) - salt-harvesting town; found silenced (mass ritual), then restored
-  - [The Waystation](locations/the-waystation.md) - camp on the Drover's Road, less than a day from Crusivar. **Current location.**
-- [Crusivar](locations/crusivar.md) - Penance Crusaders capital city on Forden (current destination)
+  - [The Waystation](locations/the-waystation.md) - camp on the Drover's Road, less than a day from Crusivar (Circle ambush)
+- [Crusivar](locations/crusivar.md) - Penance Crusaders capital city on Forden. **Current location.**
 - [Crusader Keep](locations/crusader-keep.md) - Penance Crusaders stronghold in Wilden
 - [Wicks Hollow](locations/wicks-hollow.md) - abandoned village, SE Wilden
 
-## Player Characters (Level 4)
+## Player Characters (Level 5)
 - [Raker](pcs/raker.md) - Druid
 - [Danior](pcs/danior.md) - Cleric
 - [Das](pcs/das.md) - Fighter
@@ -66,7 +66,8 @@
 - [Finn and Creel](npcs/finn-and-creel.md) - Groveborne Rangers, summoned by the Keeper
 - [Bael Threnfall](npcs/bael-threnfall.md) - ruler of the Penance Crusaders
 - [Klif](npcs/klif.md) - estranged Groveborne Ranger
-- [Inquisitor Thadric Krell](npcs/inquisitor-krell.md) - Penance Crusader inquisitor at Crusader Keep; imprisoned the party. Captain Merrin sailed with him long ago
+- [Inquisitor Thadric Krell](npcs/inquisitor-krell.md) - Penance Crusader inquisitor; imprisoned the party at Crusader Keep. **Revealed as a demon in Crusivar; defeated by the party**
+- [Halden Vayer](npcs/halden-vayer.md) - Penance Crusader, Finn's secret lover; burst in at the end of the Krell fight
 - [Captain Merrin](npcs/captain-merrin.md) - captain of The Thornbill; hired to sail the party east from Crusader Keep
 - [Onna Kelp](npcs/onna-kelp.md) - first mate of The Thornbill
 - [Old Brusk](npcs/old-brusk.md) - cook aboard The Thornbill

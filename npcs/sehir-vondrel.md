@@ -18,6 +18,9 @@ Raker and [Danior](pcs/danior.md) went below; Sehir called to **[Raker](pcs/rake
 - She **gave Raker a leather-bound box** — opened to reveal **[The Deck of Many Things](items/deck-of-many-things.md)** (13 cards, identified by Hazik). An extraordinary and dangerous gift to hand a seemingly random party — strong evidence her interest in Raker is deliberate and tied to her dreams
 - **Raker is "not to speak of her"** — she wants her presence and this exchange kept secret
 
+## ⚠️ Krell Was a Demon
+In Crusivar, **[Krell](npcs/inquisitor-krell.md) was revealed as a demon** (or occupied by one). Sehir told Raker he was **honest** and had jailed the party **for their safety**. Either she meant the **real Krell before he was taken**, she was **wrong**, or she **steered the party toward him on purpose.** Raker already wasn't sure he trusted her; this raises the stakes on the **Deck** she gave him.
+
 ## Open Threads
 - How does she know Raker, and how is she reaching minds?
 - Connection to the [Telepathy Rings](items/telepathy-rings.md) (cultist communication network) the party carries?

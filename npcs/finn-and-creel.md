@@ -16,7 +16,7 @@ Rangers of The Groveborne, called upon by the Keeper to help investigate the cul
 - Field report: [Penance Crusaders](factions/penance-crusaders.md) have tripled patrols with daily military drills — clearly preparing for something
 - 3 Crusader patrols have failed to return in the last month; official explanation is "banditry" but Finn didn't buy it
 - Assigned by the Keeper to escort the party to [Forden](locations/forden.md)
-- Had a **secret affair** with **Halden Vayer**, a [Penance Crusader](factions/penance-crusaders.md)
+- Had a **secret affair** with **[Halden Vayer](npcs/halden-vayer.md)**, a [Penance Crusader](factions/penance-crusaders.md)
 - **Killed** by a wounded Crusader rider near Wicks Hollow — the rider saw her as a traitor due to her affair with Halden and stabbed her in a fit of righteous indignation
 - Her wisp network message about [Wicks Hollow](locations/wicks-hollow.md) was **never sent** — the Groveborne does not know about the village, her death, or the Crusader betrayal
 
@@ -30,4 +30,4 @@ Rangers of The Groveborne, called upon by the Keeper to help investigate the cul
 
 ## Notes
 - Met at the Ranger Assembly in the Heart Chamber
-- **Halden Vayer** — Penance Crusader, Finn's secret lover. Current status unknown.
+- **[Halden Vayer](npcs/halden-vayer.md)** — Penance Crusader, Finn's secret lover. **Turned up in Crusivar** at the end of the fight with Krell. Probably doesn't know Finn is dead.

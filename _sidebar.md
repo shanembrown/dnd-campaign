@@ -49,6 +49,7 @@
   - [Finn and Creel](npcs/finn-and-creel.md)
   - [Bael Threnfall](npcs/bael-threnfall.md)
   - [Inquisitor Krell](npcs/inquisitor-krell.md)
+  - [Halden Vayer](npcs/halden-vayer.md)
   - [Vesker](npcs/vesker.md)
   - [Esk](npcs/esk.md)
   - [Jas](npcs/jas.md)

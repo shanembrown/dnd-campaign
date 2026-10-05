@@ -1,5 +1,8 @@
 # Inquisitor Krell
 
+> ## ⚠️ KRELL WAS A DEMON
+> In Crusivar, **Krell was revealed to be a demon, or a body occupied by one.** The party fought him at the cathedral and **won, very narrowly.** *(Fate of the body and the demon: TBC with DM.)* Everything below this box was written **before** the reveal. Read the older "honest man" notes with that in mind.
+
 > Full name: **Thadric Krell** (per [Captain Merrin](npcs/captain-merrin.md)).
 
 ## Description
@@ -48,6 +51,20 @@ A possibility worth exploring — **not yet confirmed**:
 - **What is he doing in the capital?** He was stationed at Crusader Keep. Either he was recalled, he fled, or he is pursuing the same betrayal the party is.
 
 **Open:** does he recognise them? Is he still alone, or has he been brought in? Does he know about **Marrek** hunting them?
+
+## THE REVEAL: A DEMON IN KRELL'S SKIN (Crusivar)
+- At the **central cathedral**, Krell talked **[Hazik](pcs/hazik.md) and [Das](pcs/das.md)** into sending **two of his most trusted guards** to fetch [Raker](pcs/raker.md) and [Danior](pcs/danior.md). The guards found them back at **[The Warm Ash](locations/the-warm-ash.md)** and escorted them to the cathedral.
+- **While they were on their way, the conversation with Hazik and Das turned, and Krell was revealed as a demon** (or a body occupied by one).
+- **Raker and Danior reached the cathedral, and the whole party fought. They won very narrowly.**
+- **As the fight ended, [Halden Vayer](npcs/halden-vayer.md) burst through the back door and introduced himself.** Session ended there.
+
+### What this does to everything we thought
+- **Merrin's Krell** (stern, honest, zealous, "sailed with him long ago") and **this Krell may not be the same person.** Merrin's memories are years old. **When was he taken?**
+- **[Sehir Vondrel](npcs/sehir-vondrel.md) vouched for him** (honest, jailed the party for their safety, alone). Either she spoke of the **real Krell before the possession**, she was **wrong**, or she **wanted the party to walk into him.** Her credibility takes a hit either way.
+- **The Stockade breakout** (keys outside the cells, loose hinge) was read as Krell's protection. It could instead have been **a demon letting them loose on purpose.**
+- **It fits Raker's replaced-souls theory exactly.** A Crusader body with something else inside is what Raker suspected of the people who "turn off" during [the bells](locations/the-bells-of-crusivar.md). **Krell may be proof the theory is real, and that it reaches the Inquisitors.**
+- **His "most trusted guards"**: are they demons too, or ordinary Crusaders who now saw an Inquisitor die?
+- **[Bael Threnfall](npcs/bael-threnfall.md)'s order has a demon at Inquisitor rank in its own cathedral.** Who else?
 
 ## Notes
 - Party knows (but Krell may not):
