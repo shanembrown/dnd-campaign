@@ -3,13 +3,14 @@
 [View Wiki](https://shanembrown.github.io/dnd-campaign/)
 
 ## Current Location
-- **Inside [Crusivar](locations/crusivar.md)**, staying at **[The Warm Ash](locations/the-warm-ash.md)** (rooms 7–9; a Crusader commander rents room 6). The party wears self-applied ash marks and blends into the vast crowd. **Session ended at the central cathedral, just after a narrow victory over [Inquisitor Krell](npcs/inquisitor-krell.md), who was revealed to be a DEMON** (or occupied by one). **[Halden Vayer](npcs/halden-vayer.md)**, Finn's Crusader lover, then burst through the back door and introduced himself.
+- **Inside [Crusivar](locations/crusivar.md), in the Reliquary Wing, inside the Magisterium**, face to face with **[Halrick Vord](npcs/halrick-vord.md)**: *"I've been expecting you, travelers."* The party solved his puzzle door (*"the ring stands open"*). The night before, they killed **[Krell](npcs/inquisitor-krell.md), revealed as the demon Ozreth, The Shepherd** (dead, for now). His possessed **flock turned** across the city, and ~2 dozen acolytes lie dead in the cathedral. **[Highlord Bael Threnfall](npcs/bael-threnfall.md) has left the city.** Lodging: **[The Warm Ash](locations/the-warm-ash.md)**, rooms 7–9.
 - **[The Bells of Crusivar](locations/the-bells-of-crusivar.md):** the east bell is off, its ringer counts, and some citizens "turn off" during the bells instead of meditating. Raker suspects **souls are being replaced**, and Krell makes that look real.
 - **Palewater is resolved.** The silencing was the work of **[Inquisitor-Scholar Teodric Garrow](npcs/teodric-garrow.md)**, whose **[Rite of Purification](items/the-rite-of-purification.md)** proved to be a concealed corruption of Mortivar's merciful **[Rite of the Vessel](items/the-rite-of-the-vessel.md)** — decoding both exposed exactly how the **Hollowing** is made *and how to undo it*. The reversal was cut short when the tide flooded the salt pans: **Garrow, the first 12, and ~20–23 others were lost**, and **[Dessa Kell](npcs/dessa-kell.md)** (whose Echo was destroyed rather than named) rose among the resisting undead and did not return. **But the day after, the town and its people were "remarkably back to normal" — the freed were RESTORED, not merely released. The cure works on the living.**
 
 ## Current Goal
-- Travel to [Crusivar](locations/crusivar.md) to meet [Bael Threnfall](npcs/bael-threnfall.md) and propose reforging the Groveborne-Crusader alliance (carry the [Broken Silver Coin](items/broken-silver-coin.md))
-- Find **[Halrick Vord](npcs/halrick-vord.md)** in Crusivar (sent by [Brother Ennic](npcs/brother-ennic.md); return [his brass key](items/avowed-brass-keys.md))
+- **Talk to [Halrick Vord](npcs/halrick-vord.md)** (found; sent by [Brother Ennic](npcs/brother-ennic.md); return [his brass key](items/avowed-brass-keys.md)). Who corrupted the rite? Can it be reversed on one person? Can the turned be saved?
+- **Find [Highlord Bael Threnfall](npcs/bael-threnfall.md)**, who left Crusivar, and propose reforging the Groveborne–Crusader alliance (he holds the other half of the [Broken Silver Coin](items/broken-silver-coin.md))
+- Find **Cedric**, son of the baker [Percy](npcs/percy.md), missing since the flock turned
 - **MAJOR — the Hollowing is now decoded and reversible.** The paired **[Rite of the Vessel](items/the-rite-of-the-vessel.md)** (original) + **[Rite of Purification](items/the-rite-of-purification.md)** (corrupted) show exactly how the Hollowing is made *and* how to reverse it (break the ring at the NNE seam on the climbing tide; restore anchors; name the souls out last-to-first). Proven partially workable at Palewater — a **direct lead on a cure for [Draffy](pcs/danior.md)** and the [Hollowed Woman](npcs/hollowed-woman.md).
 - Still read the **[Hollowing Ledger](items/the-hollowing-ledger.md)** and the Abyssal Hollowing document with **[The Reader's Lamp](items/the-readers-lamp.md)** — corroborate the reversal and find whether any full Hollowing was ever completely undone
 - **Caution:** the Avowed leader **[Reader Sevrin](npcs/reader-sevrin.md)** is compromised (leaks to the Crusaders); **[Inquisitor Marrek](npcs/inquisitor-marrek.md)** is hunting the party
@@ -66,8 +67,10 @@
 - [Finn and Creel](npcs/finn-and-creel.md) - Groveborne Rangers, summoned by the Keeper
 - [Bael Threnfall](npcs/bael-threnfall.md) - ruler of the Penance Crusaders
 - [Klif](npcs/klif.md) - estranged Groveborne Ranger
-- [Inquisitor Thadric Krell](npcs/inquisitor-krell.md) - Penance Crusader inquisitor; imprisoned the party at Crusader Keep. **Revealed as a demon in Crusivar; defeated by the party**
-- [Halden Vayer](npcs/halden-vayer.md) - Penance Crusader, Finn's secret lover; burst in at the end of the Krell fight
+- [Inquisitor Thadric Krell](npcs/inquisitor-krell.md) - Penance Crusader inquisitor; imprisoned the party at Crusader Keep. **Revealed as the demon Ozreth, The Shepherd; defeated by the party (for now)**
+- [Halden Vayer](npcs/halden-vayer.md) - Penance Crusader, Finn's secret lover; burst in at the end of the Krell fight; the party told him Finn is dead
+- [Crusader Fralish](npcs/crusader-fralish.md) - mid-level Crusader found locked in the empty High Seat
+- [Percy](npcs/percy.md) - Crusivar baker; her son Cedric is missing
 - [Captain Merrin](npcs/captain-merrin.md) - captain of The Thornbill; hired to sail the party east from Crusader Keep
 - [Onna Kelp](npcs/onna-kelp.md) - first mate of The Thornbill
 - [Old Brusk](npcs/old-brusk.md) - cook aboard The Thornbill

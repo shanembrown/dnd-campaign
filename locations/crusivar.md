@@ -20,6 +20,12 @@ The party **long rested at the inn** in the town a day back on the **Drover's Ro
 ### On waking at the inn
 The party woke to **a large amount of animal noise** — unremarkable on the **Drover's Road** (a livestock road), but **unexamined**. Raker has **Speak with Animals** available as a free ritual. *Follow-up: was that just drovers' herds, or was something moving?*
 
+## ⚡ The Night of the Shepherd (current session)
+- **The central cathedral:** the party killed [Krell](npcs/inquisitor-krell.md), revealed as the demon **Ozreth, The Shepherd**. No body remains. **~2 dozen acolytes lie dead**, contorted and charred at the wrists and neck. A **large pyre** stands in the square outside; the party **lit it at night** as a distraction, and the undead were drawn to it.
+- **Across the city,** a **loud sound and a bright light** seemed to "trigger" **some people, not the majority**, into looking like walking dead with **inverted faces**: likely Ozreth's possessed flock. They later **banged on the cathedral doors**. The baker [Percy](npcs/percy.md)'s son **Cedric** is missing.
+- **The High Seat** (across the square): doors open, no light, an **empty throne**, an abandoned guard room, and an **armory stripped bare**. Two wings of six doors each. [Crusader Fralish](npcs/crusader-fralish.md) was found locked in the east wing. **[Highlord Bael Threnfall](npcs/bael-threnfall.md) and his guards left** "as soon as things got dicey," and are assumed to have **left the city**.
+- **The Reliquary Wing:** Shadows and Skeletons roam it. At its heart is **the Magisterium**, home of [Halrick Vord](npcs/halrick-vord.md), sealed by **Vord's Seal** (a ring puzzle that opens only when the NNE socket is left empty).
+
 ## First Impressions — The Scale of the Place
 **Larger than anything the party has ever seen.** This is a real capital, and it reads like one.
 

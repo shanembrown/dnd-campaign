@@ -1,7 +1,7 @@
 # Inquisitor Krell
 
 > ## ⚠️ KRELL WAS A DEMON
-> In Crusivar, **Krell was revealed to be a demon, or a body occupied by one.** The party fought him at the cathedral and **won, very narrowly.** *(Fate of the body and the demon: TBC with DM.)* Everything below this box was written **before** the reveal. Read the older "honest man" notes with that in mind.
+> In Crusivar, **Krell was revealed to be a demon, or a body occupied by one.** The demon's name is **Ozreth, The Shepherd** (confirmed by the DM). The party fought him at the cathedral and **won, very narrowly.** Ozreth is **dead, or at least dead for now**. Demons may not stay down. Everything below this box was written **before** the reveal. Read the older "honest man" notes with that in mind.
 
 > Full name: **Thadric Krell** (per [Captain Merrin](npcs/captain-merrin.md)).
 
@@ -56,6 +56,10 @@ A possibility worth exploring — **not yet confirmed**:
 - At the **central cathedral**, Krell talked **[Hazik](pcs/hazik.md) and [Das](pcs/das.md)** into sending **two of his most trusted guards** to fetch [Raker](pcs/raker.md) and [Danior](pcs/danior.md). The guards found them back at **[The Warm Ash](locations/the-warm-ash.md)** and escorted them to the cathedral.
 - **While they were on their way, the conversation with Hazik and Das turned, and Krell was revealed as a demon** (or a body occupied by one).
 - **Raker and Danior reached the cathedral, and the whole party fought. They won very narrowly.**
+- **The demon was named by the DM: OZRETH, THE SHEPHERD.** Now dead, "or at least for now."
+  - *"The Shepherd"* fits the theory about the people who move in sync during the bells: a flock that needs a shepherd. Does the flock lose its guide with Ozreth gone, or does it scatter, or does something take over?
+- **Next morning: NO BODY REMAINS.** Townsfolk report a **loud sound and bright light** in the night, after which **some people** looked like walking dead with **"inverted faces."**
+- **Party theory:** Ozreth, the Shepherd, was **controlling a possessed "flock"** (the in-sync people who didn't stop for [the bells](locations/the-bells-of-crusivar.md)). His death broke the hold and they "turned." See [Percy](npcs/percy.md), whose son Cedric is missing.
 - **As the fight ended, [Halden Vayer](npcs/halden-vayer.md) burst through the back door and introduced himself.** Session ended there.
 
 ### What this does to everything we thought
